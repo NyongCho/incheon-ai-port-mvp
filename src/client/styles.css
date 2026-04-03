@@ -1,0 +1,334 @@
+:root {
+  color: #18222e;
+  background: #f4f6f8;
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.shell-card {
+  width: min(100%, 920px);
+  background: #ffffff;
+  border: 1px solid #d9e0e6;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 16px 40px rgba(24, 34, 46, 0.08);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #0b6c73;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.shell-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.shell-subtitle {
+  margin: 8px 0 0;
+  max-width: 40rem;
+  color: #4d5b68;
+  font-size: 1rem;
+}
+
+.shell-title {
+  margin: 8px 0 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.ghost-button,
+.primary-button {
+  border-radius: 999px;
+  padding: 12px 18px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ghost-button {
+  border: 1px solid #c7d2dd;
+  background: #ffffff;
+  color: #18222e;
+}
+
+.ghost-button:disabled,
+.primary-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.primary-button {
+  border: 0;
+  background: #0b6c73;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.shell-nav {
+  display: flex;
+  gap: 12px;
+  margin: 24px 0;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #d9e0e6;
+  color: #4d5b68;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  border-color: #0b6c73;
+  background: #eef8f8;
+  color: #0b6c73;
+}
+
+.panel {
+  border: 1px solid #edf1f5;
+  border-radius: 20px;
+  padding: 24px;
+  background: #fbfcfd;
+}
+
+.mobile-panel {
+  max-width: 420px;
+}
+
+.kiosk-panel,
+.arrival-panel {
+  max-width: 1120px;
+}
+
+.panel-header h2 {
+  margin: 8px 0 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.1;
+}
+
+.panel-header p:last-child {
+  margin: 12px 0 0;
+  max-width: 42rem;
+  color: #4d5b68;
+}
+
+.panel-kicker {
+  margin: 0;
+  color: #0b6c73;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.journey-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field span {
+  font-weight: 700;
+}
+
+.field-error,
+.request-error {
+  margin: 0;
+  color: #c4351f;
+  font-size: 0.95rem;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #c7d2dd;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #18222e;
+  font: inherit;
+}
+
+.info-note {
+  margin: 14px 0 0;
+  color: #4d5b68;
+}
+
+.results-section {
+  margin-top: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.handoff-card {
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: #eef8f8;
+  border: 1px solid #cbe4e6;
+}
+
+.handoff-token {
+  margin: 0;
+  color: #0b6c73;
+}
+
+.results-meta {
+  margin: 0;
+  color: #0b6c73;
+  font-weight: 700;
+}
+
+.action-card-list {
+  display: grid;
+  gap: 12px;
+}
+
+.action-card {
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #d9e0e6;
+}
+
+.action-card h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.action-card p {
+  margin: 8px 0 0;
+  color: #4d5b68;
+}
+
+.map-fallback-note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f4f8fb;
+  border: 1px dashed #c7d2dd;
+  color: #4d5b68;
+  font-size: 0.95rem;
+}
+
+.mini-map {
+  width: 100%;
+  max-width: 260px;
+  margin-top: 12px;
+  overflow: visible;
+}
+
+.mini-map text {
+  fill: #4d5b68;
+  font-size: 9px;
+  font-family: inherit;
+}
+
+.info-card,
+.arrival-list {
+  margin: 24px 0 0;
+}
+
+.info-card {
+  padding: 18px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #d9e0e6;
+}
+
+.info-card p {
+  margin: 8px 0 0;
+  color: #4d5b68;
+}
+
+.arrival-list {
+  padding-left: 20px;
+  color: #4d5b68;
+}
+
+.kiosk-token-field {
+  margin-top: 24px;
+}
+
+.kiosk-empty {
+  margin: 16px 0 0;
+  color: #4d5b68;
+}
+
+.kiosk-results {
+  margin-top: 24px;
+}
+
+.fallback-card {
+  margin-top: 24px;
+}
+
+.fallback-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.fallback-summary {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e3eaef;
+}
+
+.fallback-summary p {
+  margin: 0;
+}
+
+.arrival-meta {
+  margin-top: 24px;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .shell-card {
+    padding: 20px;
+  }
+
+  .shell-header {
+    flex-direction: column;
+  }
+}
